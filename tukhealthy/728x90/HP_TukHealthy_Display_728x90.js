@@ -1326,77 +1326,77 @@ if (reversed == null) { reversed = false; }
 	this.instance.setTransform(1145.3,55.9,3.5424,3.5424,0,0,0,130.5,18.5);
 	this.instance._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(137).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:251.45,y:22.45},13).wait(124));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(110).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:251.45,y:22.45},13).wait(151));
 
 	// dot
 	this.instance_1 = new lib.dot();
 	this.instance_1.setTransform(162.7,19,0.708,0.708,0,0,0,0.1,13.7);
 	this.instance_1._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(175).to({_off:false},0).wait(99));
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(148).to({_off:false},0).wait(126));
 
 	// B4_copy
 	this.instance_2 = new lib.B4copy();
 	this.instance_2.setTransform(477.2,55.9,3.5424,3.5424,0,0,0,130.5,18.5);
 	this.instance_2._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(165).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:251.45,y:22.45},13).wait(96));
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(138).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:251.45,y:22.45},13).wait(123));
 
 	// B5
 	this.instance_3 = new lib.B5();
 	this.instance_3.setTransform(1099.55,55.9,3.5424,3.5424,0,0,0,130.5,18.5);
 	this.instance_3._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(184).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:251.45,y:40.6},13).wait(77));
+	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(157).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:251.45,y:40.6},13).wait(104));
 
 	// dot_copy
 	this.instance_4 = new lib.dot();
 	this.instance_4.setTransform(202.2,36.5,0.708,0.708,0,0,0,0.1,13.7);
 	this.instance_4._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(205).to({_off:false},0).wait(69));
+	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(178).to({_off:false},0).wait(96));
 
 	// B5_copy
 	this.instance_5 = new lib.B5copy();
 	this.instance_5.setTransform(329.3,55.9,3.5424,3.5424,0,0,0,130.5,18.5);
 	this.instance_5._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(202).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:251.45,y:40.6},13).wait(59));
+	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(175).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:251.45,y:40.6},13).wait(86));
 
 	// B6
 	this.instance_6 = new lib.B6();
 	this.instance_6.setTransform(1183.25,55.9,3.5424,3.5424,0,0,0,130.5,18.5);
 	this.instance_6._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_6).wait(212).to({_off:false},0).to({regX:130.7,regY:18.6,scaleX:0.7085,scaleY:0.7085,x:251.45,y:58.85},13).wait(49));
+	this.timeline.addTween(cjs.Tween.get(this.instance_6).wait(185).to({_off:false},0).to({regX:130.7,regY:18.6,scaleX:0.7085,scaleY:0.7085,x:251.45,y:58.85},13).wait(76));
 
 	// dot_copy_copy
 	this.instance_7 = new lib.dot();
 	this.instance_7.setTransform(167.7,55,0.708,0.708,0,0,0,0.1,13.7);
 	this.instance_7._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_7).wait(229).to({_off:false},0).wait(45));
+	this.timeline.addTween(cjs.Tween.get(this.instance_7).wait(202).to({_off:false},0).wait(72));
 
 	// B6_copy
 	this.instance_8 = new lib.B6copy();
 	this.instance_8.setTransform(422.35,55.9,3.5424,3.5424,0,0,0,130.5,18.5);
 	this.instance_8._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_8).wait(219).to({_off:false},0).to({regX:130.7,regY:18.6,scaleX:0.7085,scaleY:0.7085,x:251.45,y:58.85},13).wait(42));
+	this.timeline.addTween(cjs.Tween.get(this.instance_8).wait(192).to({_off:false},0).to({regX:130.7,regY:18.6,scaleX:0.7085,scaleY:0.7085,x:251.45,y:58.85},13).wait(69));
 
 	// B7
 	this.instance_9 = new lib.B7();
 	this.instance_9.setTransform(822.1,55.9,3.5424,3.5424,0,0,0,130.5,18.5);
 	this.instance_9._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_9).wait(227).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:207.45,y:76.95},15).wait(32));
+	this.timeline.addTween(cjs.Tween.get(this.instance_9).wait(200).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:207.45,y:76.95},15).wait(59));
 
 	// B7_copy
 	this.instance_10 = new lib.B7copy();
 	this.instance_10.setTransform(822.1,-20.1,3.5424,3.5424,0,0,0,130.5,18.5);
 	this.instance_10._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_10).wait(233).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:322.45,y:58.95},15).wait(26));
+	this.timeline.addTween(cjs.Tween.get(this.instance_10).wait(206).to({_off:false},0).to({regX:130.7,scaleX:0.7085,scaleY:0.7085,x:322.45,y:58.95},15).wait(53));
 
 	// HEAD1a
 	this.instance_11 = new lib.HEAD1a();
